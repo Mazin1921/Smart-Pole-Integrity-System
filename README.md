@@ -72,5 +72,5 @@ This information is displayed on an **LCD** and optionally sent to a **central m
 ### Uploading Code
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/earthing-health-monitor.git
-   cd earthing-health-monitor
+   git clone https://github.com/Mazin1921/Smart-Pole-Integrity-System.git
+   
